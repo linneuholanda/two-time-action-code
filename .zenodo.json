@@ -1,0 +1,11 @@
+{
+  "title": "two-time-action-code: numerical tests for \"Training time and depth as a 1+1 field theory of learning\"",
+  "upload_type": "software",
+  "description": "Code for the numerical tests (Sec. V) of N. L. Holanda and I. E. Cunha, Training time and depth as a 1+1 field theory of learning. On deep tanh residual networks it tests the continuum limit of gradient descent and of the heavy-ball method, the Dirac flow of the Bateman–Galley doubled action, the stability of pipelined training near a minimum, and weight prediction with and without momentum.",
+  "creators": [
+    {"name": "Holanda, Nicolaus Linneu", "affiliation": "Independent researcher, São Paulo, Brazil", "orcid": "0000-0002-8484-4635"},
+    {"name": "Cunha, Ivan Eugenio", "affiliation": "Universidade do Estado de Santa Catarina"}
+  ],
+  "license": "MIT",
+  "keywords": ["field theory", "backpropagation", "pipelined training", "Dirac bracket", "Bateman–Galley formalism", "residual networks", "JAX"]
+}

@@ -1,0 +1,31 @@
+[project]
+name = "two-time-action-code"
+version = "1.0.0"
+description = "Numerical tests for \"Training time and depth as a 1+1 field theory of learning\""
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "jax[cpu]>=0.12.1",
+    "matplotlib>=3.11.2",
+    "mpmath>=1.4.1",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+run-deepnet = "master_experiments.deepnet:main"
+run-deeptests = "master_experiments.deeptests:main"
+run-pipeline-hb = "master_experiments.pipeline_hb:main"
+run-delay = "master_experiments.delay:main"
+run-lookahead = "master_experiments.lookahead:main"
+run-lookahead-momentum = "master_experiments.lookahead_momentum:main"
+run-momentum-identity = "master_experiments.momentum_identity:main"
+
+[build-system]
+requires = ["uv_build>=0.12.11,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "master_experiments"
