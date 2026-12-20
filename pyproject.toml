@@ -22,6 +22,7 @@ run-delay = "master_experiments.delay:main"
 run-lookahead = "master_experiments.lookahead:main"
 run-lookahead-momentum = "master_experiments.lookahead_momentum:main"
 run-momentum-identity = "master_experiments.momentum_identity:main"
+run-real-data = "master_experiments.real_data:main"
 
 [build-system]
 requires = ["uv_build>=0.12.11,<0.13.0"]

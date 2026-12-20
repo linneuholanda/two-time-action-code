@@ -1,4 +1,4 @@
-"""Exact form of the look-ahead over the momentum time in pipelined training (Sec. IV D of the paper).
+"""Exact form of the look-ahead over the momentum time in pipelined training (Sec. IV E of the paper).
 
 Pipelined heavy ball with both passes at the predicted parameters u = W + e (W - W_old), as in lookahead_momentum.py.
 For e = beta/(1 - beta) at every layer, u follows pipelined gradient descent (e = 0) with the step ht/(1 - beta),
