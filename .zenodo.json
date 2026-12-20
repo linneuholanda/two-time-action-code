@@ -7,5 +7,8 @@
     {"name": "Cunha, Ivan Eugenio", "affiliation": "Universidade do Estado de Santa Catarina"}
   ],
   "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "arXiv:2611.40219", "relation": "isSupplementTo", "resource_type": "publication-preprint", "scheme": "arxiv"}
+  ],
   "keywords": ["field theory", "backpropagation", "pipelined training", "Dirac bracket", "Bateman–Galley formalism", "residual networks", "JAX"]
 }
